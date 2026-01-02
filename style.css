@@ -1,0 +1,19 @@
+.pricing {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 60px;
+}
+
+.plan {
+  background: #eee;
+  padding: 40px;
+  width: 200px;
+  text-align: center;
+}
+
+.pro {
+  transform: scale(1.1);
+  background: #222;
+  color: white;
+}
